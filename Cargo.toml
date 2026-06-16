@@ -1,0 +1,13 @@
+[package]
+name = "rlp-enc"
+version = "0.1.0"
+edition = "2021"
+authors = ["Gavin Graham"]
+license = "MIT"
+description = "Command-line RLP encoder for nested hex byte arrays."
+
+[[bin]]
+name = "rlpenc"
+path = "src/main.rs"
+
+[dependencies]
